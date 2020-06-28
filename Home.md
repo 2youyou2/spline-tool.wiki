@@ -16,10 +16,10 @@
 
 There are several components can help you build the curve content.
 
-1. Sower Component
-2. Mesh Tilling Component
-3. Scatter Component
-4. Terrain Sculpt Component
+1. [Sower Component](https://github.com/2youyou2/spline-tool/wiki/Sower-Component)
+2. [Mesh Tilling Component](https://github.com/2youyou2/spline-tool/wiki/Mesh-Tilling-Component)
+3. [Scatter Component](https://github.com/2youyou2/spline-tool/wiki/Scatter-Component)
+4. [Terrain Sculpt Component](https://github.com/2youyou2/spline-tool/wiki/Terrain-Sculpt-Component)
 
 
  
