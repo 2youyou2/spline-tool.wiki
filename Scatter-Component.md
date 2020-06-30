@@ -29,4 +29,4 @@ for (let i = 0; i < items.length; i++) {
   - **Line** - Scatter the items on both sides of the spline curve lines.
 - **ScatterLineOffset** - The Scatter line start offset, only worked when **Type** is **Line**.
 - **ScatterLineWidth** - The Scatter line width range, only worked when **Type** is **Line**.
-- **Volumes** - The Scatter Volumes.
+- **Volumes** - The Scatter Volumes can let you specified how many count generated in an area. 
