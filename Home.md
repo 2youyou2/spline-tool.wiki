@@ -14,12 +14,14 @@
 
 # The Spline Util Components
 
-There are several components can help you build the curve content.
+There are several components can help you build the curve content. The Spline Util Component will auto search the Spline Component or the Spline Node Component from self node to scene node. If find a Spline Component, the Spline Util Component works with the whole spline curve. If find a Spline Node Component, the Spline Util Component only works with the part of the Spline Curve starts from the Spline Node and end with the next Spline Node.
 
 1. [Sower Component](https://github.com/2youyou2/spline-tool/wiki/Sower-Component)
 2. [Mesh Tilling Component](https://github.com/2youyou2/spline-tool/wiki/Mesh-Tilling-Component)
 3. [Scatter Component](https://github.com/2youyou2/spline-tool/wiki/Scatter-Component)
 4. [Terrain Sculpt Component](https://github.com/2youyou2/spline-tool/wiki/Terrain-Sculpt-Component)
+
+
 
 
  
